@@ -5,6 +5,7 @@
 **Getting Started**
 - [[Getting-Started]]
 - [[Setup-Installation]]
+- [[Glossary]]
 - [[FAQ]]
 
 **Methodology**
@@ -14,6 +15,12 @@
 
 **Advanced**
 - [[Scaling-Multiple-Instructors]]
+- [[Case-Study]]
+
+**Reference**
+- [[Contributing]]
+- [[Localization]]
+- [[Content-Lifecycle]]
 
 **Ecosystem**
 - [[Ecosystem-Overview]]

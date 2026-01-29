@@ -8,11 +8,16 @@ The systematic process for transforming source content into deliverable course m
 
 Every module goes through four phases:
 
-```
-Phase 1: Content Audit     → What needs to be taught?
-Phase 2: Presentation Dev  → How will it be shown?
-Phase 3: Speaker Notes     → How will it be taught?
-Phase 4: Production        → How will it be delivered and captured?
+```mermaid
+flowchart LR
+    A["Phase 1\nContent Audit"] --> B["Phase 2\nPresentation Dev"]
+    B --> C["Phase 3\nSpeaker Notes"]
+    C --> D["Phase 4\nProduction"]
+
+    A -.- A1["What needs to be taught?"]
+    B -.- B1["How will it be shown?"]
+    C -.- C1["How will it be taught?"]
+    D -.- D1["How will it be delivered?"]
 ```
 
 Each phase has defined inputs, outputs, and quality gates. A module doesn't advance until the current phase is complete.
@@ -154,37 +159,64 @@ Module marked PUBLISHED when video accessible, transcript accurate, announcement
 
 ## Phase Transitions
 
+```mermaid
+flowchart TD
+    subgraph Phase1["Phase 1: Content Audit"]
+        P1[Topic Outline]
+    end
+
+    subgraph Phase2["Phase 2: Presentation"]
+        P2[Slide Deck]
+    end
+
+    subgraph Phase3["Phase 3: Speaker Notes"]
+        P3[Delivery Script]
+    end
+
+    subgraph Phase4["Phase 4: Production"]
+        P4[Published Assets]
+    end
+
+    Phase1 -->|"Outline approved?"| Phase2
+    Phase2 -->|"Slides reviewed?"| Phase3
+    Phase3 -->|"Notes complete?"| Phase4
 ```
-┌─────────────────┐
-│   Phase 1       │
-│ Content Audit   │
-│                 │
-│ Output: Outline │
-└────────┬────────┘
-         │ Outline approved?
-         ▼
-┌─────────────────┐
-│   Phase 2       │
-│ Presentation    │
-│                 │
-│ Output: Slides  │
-└────────┬────────┘
-         │ Slides reviewed?
-         ▼
-┌─────────────────┐
-│   Phase 3       │
-│ Speaker Notes   │
-│                 │
-│ Output: Notes   │
-└────────┬────────┘
-         │ Notes complete?
-         ▼
-┌─────────────────┐
-│   Phase 4       │
-│ Production      │
-│                 │
-│ Output: Assets  │
-└─────────────────┘
+
+### Quality Gates Between Phases
+
+```mermaid
+flowchart LR
+    subgraph QG["Quality Gate Checkpoints"]
+        direction TB
+        G1["Gate 1: Outline Review\n- Covers objectives?\n- Realistic timing?\n- Gaps identified?"]
+        G2["Gate 2: Slide Review\n- Visual consistency?\n- Within budget?\n- Accessible?"]
+        G3["Gate 3: Notes Review\n- Speakable?\n- Timing verified?\n- Transitions smooth?"]
+        G4["Gate 4: Publication\n- Video accessible?\n- Transcript accurate?\n- Announcement posted?"]
+    end
+```
+
+### Repository Handoffs
+
+```mermaid
+flowchart TB
+    subgraph HUB["teaching-at-scale (Hub)"]
+        M[Methodology & Standards]
+    end
+
+    subgraph CDK["curriculum-dev-kit"]
+        T[Templates & Examples]
+        P1[Phase 1-3 Work]
+    end
+
+    subgraph RP["recording-pipeline"]
+        A[Automation & Skills]
+        P4[Phase 4 Processing]
+    end
+
+    M --> T
+    M --> A
+    P1 -->|"Completed module"| P4
+    P4 -->|"Lessons learned"| M
 ```
 
 **Key rule:** Don't skip phases. Rushing to recording without solid notes creates inconsistent delivery. Rushing to slides without outline approval creates rework.
