@@ -92,4 +92,4 @@ When you're running multiple cohorts, producing 50+ modules, and recording 60+ h
 - Start with [[Getting-Started]] to understand how to navigate
 - See [[Lessons-Learned]] for real-world insights
 - Check [[FAQ]] for common questions
-- Open an [issue on GitHub](https://github.com/Baesic-Project-Manager/teaching-at-scale/issues) for suggestions
+- Start a [discussion on GitHub](https://github.com/Baesic-Project-Manager/teaching-at-scale/discussions) for questions or ideas
