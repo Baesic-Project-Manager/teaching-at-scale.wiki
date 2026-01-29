@@ -66,22 +66,17 @@ The templates and methodology still apply regardless of slide format.
 
 ## Technical Questions
 
-### What do I need to run the recording pipeline?
+### Where are the setup instructions?
 
-- Python 3.10+
-- NVIDIA GPU with CUDA (for fast transcription)
-- ffmpeg
-- API key for AI services (Claude, MiniMax, etc.)
+See [[Setup-Installation]] for complete setup guides for both curriculum-dev-kit and recording-pipeline, including prerequisites, step-by-step installation, and troubleshooting.
 
-See [recording-pipeline docs](https://github.com/Baesic-Project-Manager/recording-pipeline) for full setup.
+### Can I use the system without a GPU?
 
-### Does the pipeline work without a GPU?
-
-Yes, but transcription will be much slower. faster-whisper can run on CPU, but a 1-hour recording might take 30+ minutes instead of ~10.
+Yes, but recording-pipeline transcription will be slower (~30-45 min for a 1-hour recording instead of ~10 min). curriculum-dev-kit has no GPU requirement.
 
 ### Can I use different AI providers?
 
-Yes. The pipeline is designed for Anthropic-compatible APIs. MiniMax, Claude, and similar services work. Update the API configuration as needed.
+Yes. The pipeline supports Anthropic-compatible APIs (Claude, MiniMax, etc.). See [[Setup-Installation]] for configuration details.
 
 ---
 
@@ -197,8 +192,23 @@ The workflow handles this well:
 
 ---
 
+## Getting Help
+
+### When should I use Discussions vs Issues?
+
+| Use... | For... |
+|--------|--------|
+| **Discussions** | Questions, ideas, sharing your implementations, general conversation |
+| **Issues** | Bug reports, specific feature requests, documentation errors |
+
+Each repo has its own Discussions board for questions specific to that component.
+
+---
+
 ## See Also
 
 - [[Getting-Started]] — Where to begin
+- [[Setup-Installation]] — Technical setup guides
 - [[Four-Phase-Workflow]] — The complete methodology
 - [[Lessons-Learned]] — What works in practice
+- [[Ecosystem-Overview]] — How the repos connect

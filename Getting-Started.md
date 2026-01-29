@@ -128,8 +128,25 @@ A module doesn't advance until the current phase is complete. Skipping phases de
 
 ---
 
+## Getting Help
+
+### Discussions vs Issues
+
+| Use... | For... |
+|--------|--------|
+| **[Discussions](https://github.com/Matticus34/teaching-at-scale/discussions)** | Questions, ideas, sharing your implementations |
+| **Issues** | Bug reports, documentation errors, specific feature requests |
+
+Each repo has its own Discussions board. Use the one that matches your question:
+- [teaching-at-scale Discussions](https://github.com/Matticus34/teaching-at-scale/discussions) — Methodology questions
+- [curriculum-dev-kit Discussions](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/discussions) — Template and brief questions
+- [recording-pipeline Discussions](https://github.com/Baesic-Project-Manager/recording-pipeline/discussions) — Pipeline and automation questions
+
+---
+
 ## See Also
 
 - [[Four-Phase-Workflow]] — The complete methodology
 - [[Lessons-Learned]] — What actually works in practice
+- [[Setup-Installation]] — Technical setup guides
 - [[FAQ]] — Common questions
