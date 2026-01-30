@@ -7,30 +7,31 @@ How the three Teaching at Scale repositories work together.
 ## The Complete Picture
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#4a5568', 'primaryTextColor': '#fff', 'primaryBorderColor': '#2d3748', 'lineColor': '#718096', 'secondaryColor': '#2d3748', 'tertiaryColor': '#1a202c'}}}%%
 flowchart LR
-    subgraph PRE["curriculum-dev-kit"]
-        direction TB
-        P1["Briefs"]
-        P2["Slides"]
-        P3["Speaker Notes"]
+    subgraph CDK["<b>curriculum-dev-kit</b><br/>PRE-RECORDING"]
+        A1[Briefs]
+        A2[Slides]
+        A3[Speaker Notes]
     end
 
-    subgraph LIVE["LIVE SESSION"]
-        L1["You teach"]
+    subgraph SESSION["<b>LIVE SESSION</b>"]
+        B1[You Teach]
     end
 
-    subgraph POST["recording-pipeline"]
-        direction TB
-        R1["Transcripts"]
-        R2["Chapters"]
-        R3["Recaps"]
+    subgraph RP["<b>recording-pipeline</b><br/>POST-RECORDING"]
+        C1[Transcripts]
+        C2[Chapters]
+        C3[Recaps]
     end
 
-    PRE --> LIVE --> POST
+    CDK --> SESSION --> RP
 
-    subgraph HUB["teaching-at-scale (this wiki)"]
-        H1["Philosophy • Methodology • Lessons Learned"]
-    end
+    HUB["<b>teaching-at-scale</b><br/>Philosophy • Methodology • Lessons Learned"]
+
+    HUB -.- CDK
+    HUB -.- SESSION
+    HUB -.- RP
 ```
 
 ---
