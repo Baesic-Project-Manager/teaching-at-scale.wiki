@@ -40,7 +40,7 @@ flowchart LR
 
 | Repo | Purpose | When to Use |
 |------|---------|-------------|
-| **[teaching-at-scale](https://github.com/Matticus34/teaching-at-scale)** | Methodology hub — philosophy, workflow documentation, lessons learned | Understanding the "why" behind the system |
+| **[teaching-at-scale](https://github.com/Baesic-Project-Manager/teaching-at-scale)** | Methodology hub — philosophy, workflow documentation, lessons learned | Understanding the "why" behind the system |
 | **[curriculum-dev-kit](https://github.com/Baesic-Project-Manager/curriculum-dev-kit)** | Pre-recording content development — templates for briefs, slides, speaker notes | Before you record: building your content |
 | **[recording-pipeline](https://github.com/Baesic-Project-Manager/recording-pipeline)** | Post-recording automation — transcription, chapters, recaps | After you record: processing outputs |
 

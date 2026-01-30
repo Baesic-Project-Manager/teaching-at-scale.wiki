@@ -50,7 +50,7 @@ For larger changes:
 1. Fork the relevant repo
 2. Clone the wiki:
    ```bash
-   git clone https://github.com/Matticus34/teaching-at-scale.wiki.git
+   git clone https://github.com/Baesic-Project-Manager/teaching-at-scale.wiki.git
    ```
 3. Make changes locally
 4. Push to your fork
