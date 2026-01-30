@@ -70,7 +70,7 @@ When you're running multiple cohorts, producing 50+ modules, and recording 60+ h
 | Repo | What It Does |
 |------|--------------|
 | [curriculum-dev-kit](https://github.com/Baesic-Project-Manager/curriculum-dev-kit) | 4-phase workflow for building modules: Content Audit → Research → Brief → Production. Templates for outlines, briefs, speaker notes, HTML slides. |
-| [recording-pipeline](https://github.com/Baesic-Project-Manager/recording-pipeline) | Automated post-production: one recording → transcript + clean text + YouTube chapters + LMS recap + promise extraction. GPU-accelerated, Discord-notified. |
+| [recording-pipeline](https://github.com/Baesic-Project-Manager/recording-pipeline) | Automated post-production: one recording → transcript + clean text + YouTube chapters + LMS recap + promise extraction. GPU-accelerated. |
 | teaching-at-scale | Philosophy, governance, and lessons learned (this repo). |
 
 ---

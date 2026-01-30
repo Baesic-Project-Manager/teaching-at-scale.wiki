@@ -155,9 +155,9 @@ OBS Studio is recommended because:
 ### What if a recording fails?
 
 The pipeline has failure recovery:
-- Job tickets track progress
-- `--retry-failed` flag processes incomplete jobs
-- Individual steps can be skipped if already complete
+- Job tickets track progress through each step
+- Delete the job ticket and rerun to reprocess
+- Use `--skip-transcribe` to skip completed transcription
 
 ### How do I handle recordings without clear verbal announcements?
 
