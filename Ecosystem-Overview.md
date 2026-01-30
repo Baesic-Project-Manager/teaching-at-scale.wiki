@@ -6,24 +6,31 @@ How the three Teaching at Scale repositories work together.
 
 ## The Complete Picture
 
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│                      TEACHING AT SCALE ECOSYSTEM                        │
-│                                                                         │
-│  ┌───────────────────┐    ┌───────────────────┐    ┌─────────────────┐ │
-│  │  curriculum-dev-  │    │   LIVE SESSION    │    │   recording-    │ │
-│  │       kit         │ ──►│   (You teach)     │ ──►│    pipeline     │ │
-│  │  [PRE-RECORDING]  │    │                   │    │ [POST-RECORDING]│ │
-│  └───────────────────┘    └───────────────────┘    └─────────────────┘ │
-│          │                                                  │           │
-│          ▼                                                  ▼           │
-│   Briefs, Slides,                                   Transcripts,        │
-│   Speaker Notes                                     Chapters, Recaps    │
-│                                                                         │
-├─────────────────────────────────────────────────────────────────────────┤
-│  teaching-at-scale (this wiki)                                          │
-│  Philosophy • Methodology • Lessons Learned • Governance                │
-└─────────────────────────────────────────────────────────────────────────┘
+```mermaid
+flowchart LR
+    subgraph PRE["curriculum-dev-kit"]
+        direction TB
+        P1["Briefs"]
+        P2["Slides"]
+        P3["Speaker Notes"]
+    end
+
+    subgraph LIVE["LIVE SESSION"]
+        L1["You teach"]
+    end
+
+    subgraph POST["recording-pipeline"]
+        direction TB
+        R1["Transcripts"]
+        R2["Chapters"]
+        R3["Recaps"]
+    end
+
+    PRE --> LIVE --> POST
+
+    subgraph HUB["teaching-at-scale (this wiki)"]
+        H1["Philosophy • Methodology • Lessons Learned"]
+    end
 ```
 
 ---
